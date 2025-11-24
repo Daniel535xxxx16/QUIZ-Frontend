@@ -1,0 +1,10 @@
+-- CreateTable
+CREATE TABLE "Hero" (
+    "id" INTEGER NOT NULL PRIMARY KEY AUTOINCREMENT,
+    "name" TEXT NOT NULL,
+    "title" TEXT NOT NULL,
+    "race" TEXT NOT NULL,
+    "mana" INTEGER NOT NULL,
+    "level" INTEGER NOT NULL,
+    "createdAt" DATETIME NOT NULL DEFAULT CURRENT_TIMESTAMP
+);

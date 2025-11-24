@@ -1,0 +1,18 @@
+generator client {
+  provider = "prisma-client-js"
+}
+
+datasource db {
+  provider = "sqlite"
+  url      = env("DATABASE_URL")
+}
+
+model Hero {
+  id        Int      @id @default(autoincrement())
+  name      String
+  title     String
+  race      String   // bisa ras Human, Orc, Undead, Night Elf, Naga
+  mana      Int
+  level     Int
+  createdAt DateTime @default(now())
+}
